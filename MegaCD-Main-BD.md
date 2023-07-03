@@ -2,3 +2,4 @@
 
 Here is a separate page about the Mega CD Main board part of the project.
 
+You might have a [link to the repo](https://github.com/Board-Folk/MegaCD-Main-BD) here as well, a standard section about the maintainer(s) f the project, etc.
