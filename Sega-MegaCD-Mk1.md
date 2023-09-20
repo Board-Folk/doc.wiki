@@ -18,7 +18,7 @@ The Connect BD connects the Main BD to the Mega Drive console. Early revisions o
 
 # Flexible Flat Cable (FFC)
 
-Many problems can be traced to broken cables between. Both FFCs are 1.25mm pitch, further specifications as follows:
+Many problems can be traced to broken cables between the various components. Both FFCs are 1.25mm pitch, further specifications as follows:
 
 * Main BD to Sub BD: 21P, 100mm
 * Main BD to CD-ROM: 25P, 150mm
