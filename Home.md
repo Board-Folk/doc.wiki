@@ -4,7 +4,7 @@ Welcome to the Board Folk Wiki
 
 ## Projects
 
-### Commodore Amiga A2000
+### Commodore Amiga
 
 * [A2000 Buster Tower](https://github.com/Board-Folk/A2000BusterTower)
 
