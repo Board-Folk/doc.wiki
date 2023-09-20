@@ -8,6 +8,10 @@ Welcome to the Board Folk Wiki
 
 * [A2000 Buster Tower](https://github.com/Board-Folk/A2000BusterTower)
 
+### NEC
+
+* [PC Engine](https://github.com/Board-Folk/doc/wiki/PC-Engine)
+
 ### Sega
 
 * [Mega CD/Sega CD Mk1](https://github.com/Board-Folk/doc/wiki/Sega-MegaCD-Mk1) (front-loader)
