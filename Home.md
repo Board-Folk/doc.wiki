@@ -10,7 +10,7 @@ Welcome to the Board Folk Wiki
 
 ### NEC
 
-* [PC Engine](https://github.com/Board-Folk/doc/wiki/PC-Engine)
+* [PC Engine](https://github.com/Board-Folk/doc/wiki/NEC-PC-Engine)
 
 ### Sega
 
