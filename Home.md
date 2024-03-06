@@ -15,6 +15,7 @@ Welcome to the Board Folk Wiki
 ### Sega
 
 * [Mega CD/Sega CD Mk1](https://github.com/Board-Folk/doc/wiki/Sega-MegaCD-Mk1) (front-loader)
+* [Neptune](https://github.com/Board-Folk/doc/wiki/Neptune)
 
 ## Other Resources
 
