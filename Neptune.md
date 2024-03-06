@@ -18,8 +18,9 @@ for botched attempts at using these boards.
 ## Features and Limitations
 
 * Fits original Mega Drive/Genesis 2 or DVIZIX Neptune cases. Separate power/reset
-  switch locations are provided for each (see the `stl` directory for files with
-  which to 3D print spacers for the buttons if using the DVIZIX case).
+  switch locations are provided for each (these
+  [STL files](https://github.com/Board-Folk/doc/raw/main/files/neptune/buttons_stl.zip)
+  can be used to 3D print spacers for the buttons if using the DVIZIX case).
 * Modern power circuit by Zaxour (requires 9V PSU rated for at least 1A).
 * Integrated switchless region mod using PIC16F630 or compatible programmed with
   [this hex file](https://raw.githubusercontent.com/Board-Folk/doc/main/files/neptune/switchless.hex).
