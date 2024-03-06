@@ -1,5 +1,7 @@
 # Neptune 32X/MD2
 
+**This is PRELIMINARY documentation for early builders.**
+
 The Sega Neptune was an unreleased console that would have been a stand-alone 32X.
 This project provides a PCB that combines the 32X and Mega Drive/Genesis 2 that fits
 in an original Mega Drive/Genesis 2 case or the reimagined Neptune case designed by
