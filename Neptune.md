@@ -240,7 +240,7 @@ The resources are provided "as-is" without warranty of any kind, either
 expressed or implied, including, but not limited to, the implied warranties
 of merchantability and fitness for a particular purpose.
 
-[IBOM]: http://htmlpreview.github.io/?https://raw.githubusercontent.com/Board-Folk/Neptune/master/bom/ibom.html
+[IBOM]: http://htmlpreview.github.io/?https://raw.githubusercontent.com/Board-Folk/doc/main/files/neptune/ibom.html
 [Switchless]: https://github.com/atomicretronl/switchless
 [Revisions]: https://segaretro.org/Sega_Mega_Drive/Hardware_revisions
 [240p]: https://junkerhq.net/xrgb/index.php?title=240p_test_suite
