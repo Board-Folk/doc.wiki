@@ -33,11 +33,11 @@ submit an issue.
   power switch with a different footprint to that of the push button style.
 * Modern power circuit by Zaxour (requires 9V DC PSU rated for at least 1A).
 * Integrated switchless region mod using PIC16F630 or compatible programmed with
-  the `switchless_xxxx.hex` files in this repo ([source here][Switchless]). Use
+  the [`switchless_xxxx.hex`](https://github.com/Board-Folk/doc/tree/main/files/neptune) files ([source here][Switchless]). Use
   the file that matches your LED's pinout.
 * Integrated "Triple Bypass" mod for improved RGB and audio.
-* Provisional support for Sega Master System games via integrated mod by DogP.\*
-* Compatible with the original Sega CD/Mega CD.\*\*
+* Provisional support for Sega Master System games via integrated mod by DogP. \*
+* Compatible with the original Sega CD/Mega CD. \*\*
 * Not compatible with flash cart-based Sega CD/Mega CD implementations such as
   the Mega EverDrive Pro.
 * As the 32X hardware is integrated into the design, there is NO way to disable this.
